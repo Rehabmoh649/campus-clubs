@@ -1,0 +1,8 @@
+{
+    "files.exclude":{
+        "tsconfig*.json":true,
+        "package*":true,
+        "node_modules":true,
+        "eslint*":true
+    }
+}
